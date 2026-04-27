@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SURVEY FORM</title>
+</head>
+<body>
+    <form >
+        <h1 align="center">SURVEY FORM</h1>
+        <fieldset>
+            <label for="Username">USERNAME :</label>
+            <input type="text" required name="Username" placeholder="Enter your Username">
+            <br><br>
+            <label for="feedback">FEEDBACK :</label>
+            <textarea name="feedback" placeholder="Enter your Feedback...."></textarea>
+            <br><br>
+            <label for="Rating">RATING :</label>
+            <input type="radio" name="Rating" id="Rating" value="1">⭐
+            <input type="radio" name="Rating" id="Rating" value="2">⭐⭐
+            <input type="radio" name="Rating" id="Rating" value="3">⭐⭐⭐
+            <input type="radio" name="Rating" id="Rating" value="4">⭐⭐⭐⭐
+            <input type="radio" name="Rating" id="Rating" value="5">⭐⭐⭐⭐⭐
+            <br><br>
+            <label for="Fav tech">FAVOUIRATE TECHNOLOGY :</label>
+            <select>
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="java">JAVA</option>
+                <option value="python">PYTHON</option>
+            </select>
+            <br><br>
+                <label for="subscribe">Subscribe:</label>
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox">Subscribe to updates
+                </label><br><br>
+            </div>
+            <button type="submit">Submit</button>
+            
+        </fieldset>
+    </form>
+</body>
+</html>

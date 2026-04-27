@@ -1,0 +1,182 @@
+table Attributes:
+----------------
+1.border
+2.cellspacing  :used to apply space b/w cells in table
+3.cell padding :to apply the space b/w cell border and content
+4.align
+5.bgcolor
+
+Table attribute
+
+
+
+
+
+
+
+
+
+
+Forms in html
+-----------
+       ->Forms are used to collect user information digitally 
+form tags:
+----------
+ 1.<form></form>
+ 2.<feildset></feildset>   ->feildset is used to design border feildset
+ 3.<legend></legend>       ->used to lable the form
+ 4.<label></label>         ->used to lable input feildset
+ 5.<input>                 ->used collect input from user
+ 6.<button></button>       ->used dipaly button in form
+ 7.<textarea></textarea>   ->used to collect large data text(this is the felxiable input)
+ 8.<select></select>       ->used to group the options (<option></option>)
+
+
+
+form attributes:
+   1.action 
+   2.method
+
+   fieldset attributes:
+   1.style
+   2.id
+   3.class
+
+   legend attributes
+   1.align
+   2.style
+   3.id
+   4.class
+
+   label attributs:
+   1.for(used to link input feild)
+   2.id
+   3.class
+   4.style
+
+   input attributes:
+   1.type
+   2.id
+   3.placeholder
+   4.name
+   5.min
+   6.max
+   7.pattern
+   8.min length
+   9.maxlenght
+   10.required
+   11.readonly
+   12.style
+   13.class
+
+   button attributes:
+   1.type
+   2.id 
+   3.class
+   4.style
+
+   textarea attributes
+   1.id
+   2.class
+   3.required
+   4.placeholder
+
+
+
+
+
+
+   (if we want to navigate paste the url in the from action )
+
+
+   input type attributes values:
+   --------------------------
+   1.text
+   2.email
+   3.password
+   4.date
+   5.datetime
+   6.datetime-local
+   7.week
+   8.month
+   9.telphon
+   10.radio
+   11.checkbox
+   12.range
+   13.url
+   14.image
+   15.button
+   16.submit
+   17.reset
+   18.file 
+   19.search
+   
+
+   media tags
+   --------------
+         ->media tags are used to display audio,video or to embed google maps,youtube videos,doc,webpages...etc
+         ->media tags like
+           1.audio
+               -> <audio></audio> are used to display audios in web pag audio tags Attributes:
+               -------------
+               1.src(source)
+               2.controls
+               3.muted
+               4.loop
+               5.autoplay
+
+
+
+
+3. iframe
+       -><iframe></iframe> tag are used to embed google maps , youtube videos , documents , website , webpage ...
+       iframe attributes:
+       -------------
+       1.src
+       2.frameborder
+       3.height
+       4.width
+
+     anchor tag (linking tag):
+ -> <a> </a> tag used to link external wedsites, webpages ,documents, javascript alert messages etc..
+ -> <a> </a> tag content default color blue
+ ->active  <a> </a> tag content color: read
+ ->visited <a> </a> tag content color : purple 
+   
+anchor tag attributes:
+1.href : it will accept url or path as a value
+2.target: it will decide the page will open in new tab or same tab based on the values {_blank ,_self,_top,_parent}
+3. Download 
+
+
+Semantic tags  :
+---------------
+  ->semantic tags are used to build proper structure of code/ web page
+  ->using semantic tags we can increase SEo (search engine )
+
+
+
+
+  semantic tags like
+1.<header></header>
+2.<footer></footer>
+3.<nav></nav>
+4.<main></main>
+5.<section></section>
+6.<figure></figure.
+7.<detail></deatil>
+8.<aside></aside>
+9.<articles></articles>
+10.<strong></strong>
+11.<em></em>
+
+
+svg tags:
+---------
+
+      
+
+
+
+
+
