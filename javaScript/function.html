@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let userDetails =function(userName,password){
+            console.log("this is functional Expression");
+            return userName+" "+password
+            console.log("HELLO");
+        }
+
+        let result=userDetails("karthi1916","m1916");
+        console.log(userDetails("mk1916","k1619"));
+        console.log(result);
+
+        //normal function
+        function employeeDetails(name,role,salary,address){
+           // console.log("This is Normal function");
+            //console.log("name:",name);
+            //console.log("role:",role);
+            //console.log("salary:",salary);
+            //console.log("address:",address);
+            return[name,role,salary,address]
+        }
+        let empl= employeeDetails("karthi","web developer",100000,"USA")
+        console.log(empl);
+
+        //immediate invoking function
+        (function (){
+            let apikey ="AIzaSyBt3mKgn42tETUOVZmL8tLANQzfcvOJVEE"
+            console.log("this is invoking");
+            return apikey;
+        }
+        )
+
+        //arrow function
+        let arrowFun=()=>console.log("Arrow function");
+        arrowFun()
+        arrowFun()
+        arrowFun();
+
+        let test=(skills,name) => {
+            let a =10
+            let b =20
+            console.log(a,b);
+            console.log("Name:",name,"Skills:",skills)
+        }
+
+        test(["node js","express js","mangoDb","reactJs"],"karthik")
+
+        //nested function
+
+        // function outerFun(){
+
+          //  function innerFun(){
+            //    console.log("inner function");
+            //}
+            //console.log("outer function");
+            //innerFun()
+         //}
+         //outerFun()
+            function outerfun(count){
+            console.log("outerfunction");
+            return function innerfun(){
+                //console.log("inner fucntion");
+                return count++;
+            }
+        }
+        let result1=outerfun(1)
+        console.log(result1());
+        console.log(result1());
+        console.log(result1());
+        console.log(result1());
+        
+
+
+        function homepage(){
+            console.log("Home Page");
+
+        }
+        function loginpage(){
+            console.log("login page logic");
+
+
+        }
+        function regpage(){
+            console.log("Registration page logic");
+
+        }
+
+        homepage(regpage(),loginpage())
+
+        function display(fun1,fun2){
+
+        }
+
+        display(()=> {
+            console.log("First callback function");
+        } , ()=>{
+            console.log("Second callback function");
+        })
+
+        //generator function
+
+        function* generator(){
+            yield 10;
+            yield 50;
+            yield 60;
+            console.log("this is generator logic")
+
+
+        }
+        let nextGen=generator();
+        console.log(nextGen.next().value);
+        console.log(nextGen.next().value);
+        console.log(nextGen.next().value);
+        console.log(nextGen.next().value);
+    </script>
+</body>
+</html>

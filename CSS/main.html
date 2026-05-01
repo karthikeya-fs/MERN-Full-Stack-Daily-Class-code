@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+
+        }
+
+        ol {
+            background-color: bisque;
+            height: 100px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-direction: row;
+            list-style: none;
+            flex-wrap: wrap;
+            padding: 20px 0px;
+
+
+
+
+        }
+
+        li {
+            font-weight: bold;
+            font-style: italic;
+            text-shadow: 2px 2px 2px burlywood;
+            color: aliceblue;
+            background-color: burlywood;
+            padding: 10px 20px;
+            border-radius: 8px;
+            flex-grow: 1;
+            margin: 8px 30px;
+            text-align: center;
+        }
+
+        video {
+            width: 100vw;
+            height: 500px;
+        }
+
+        #electonic-devices {
+            padding-top: 100px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            align-items: center;
+            position: relative;
+            bottom: 150px;
+            backdrop-filter: blur(10px);
+            background-color: rgb(172, 193, 193);
+
+        }
+
+        #electonic-devices>div {
+            height: 450px;
+            width: 350px;
+            border-top: 5px solid rgb(71, 115, 154);
+            margin: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+            border-radius: 20px;
+            padding: 10px 20px;
+            background-color: rgb(120, 120, 101);
+            animation: scaling;
+            animation: 3s;
+
+
+        }
+
+        h1 {
+            position: absolute;
+            top: 150px;
+            left: 500px;
+            backdrop-filter: blur(10px);
+            text-shadow: 4px 4px 4px rgb(83, 138, 142);
+            padding: 10px 30px;
+            border-radius: 10px;
+            box-shadow: 5px 5px 5px white;
+            color: whitesmoke;
+            animation-name: scaling;
+            animation-duration: 3s;
+        }
+
+        #product-card img {
+            height: 250px;
+            width: 200px;
+            border-radius: 10px;
+        }
+
+        .product-info h4 {
+            font-size: 20px;
+        }
+
+        .product-info h4,
+        p {
+            color: aliceblue;
+            margin-left: 25px;
+            font-style: italic;
+        }
+
+        .btn-container>button {
+            padding: 10px 20px;
+            font-weight: bold;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            border-radius: 8px;
+            border: none;
+            margin: 0px 20px;
+            font-size: 19px;
+        }
+
+        .btn-container>button:first-child {
+            background-color: aqua;
+        }
+
+        .btn-container>button:last-child {
+            background-color: blueviolet;
+        }
+        #ELECTRONIC-DEVICE-SECTION{
+            position: relative;
+            bottom: 80px;
+            left: 0;
+            z-index: 1;
+            font-style: 40px;
+            font-style: italic;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            text-shadow: white;
+        }
+        #product-card img{
+            height: 250px;
+            width: 200px;
+            border-radius: 10px;
+        }
+        #product-card img:hover{
+            transform: skew(10deg);
+            box-shadow: 2px 2px 8px aliceblue;
+        }
+        .product-info h4{
+            font-size: 20px;
+        }
+        .product-info h4,p{
+            color: aliceblue;
+            margin-left: 25px;
+            font-style: italic;
+        }
+        .btn-container>button{
+            padding: 10px 20px;
+            font-weight: bold;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            border-radius: 8px;
+            border: none;
+            margin: 0px 20px;
+            font-size: 19px;
+        }
+        .btn-container>button:first-child{
+            background-color: aqua;
+        }
+        .btn-container>button:last-child{
+            background-color: blueviolet;
+        }
+        aside{
+            position: fixed;
+            top: 40%;
+            border: 2px solid black;
+            padding: 25px 10px;
+            display: inline-flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            z-index: 1;
+            margin-left: 10px;
+            border-radius: 50px;
+            height: 250px;
+            background-image: radial-gradient(transparent,black);
+        }
+        aside img:hover{
+            cursor: pointer;
+            box-shadow: 2px 2px 2px black;
+            transform: translate(10px);
+
+
+        }
+         aside img{
+            height: 50px;
+            width: 50px;
+            border-radius: 50px;
+        }
+
+        @keyframes scaling{
+            0%{
+                transform: scale(0);
+            }
+            25%{
+                transform: rotate(0deg);
+
+            }
+            70%{
+                transform: rotate(360deg);
+
+            }
+            100%{
+                transform: scale(1);
+            }
+        }
+
+        @keyframes moving{
+            from{
+                transform: translateY(200px);
+            }
+            to{
+                transform: translateY(0px);
+            }
+        }
+
+        body{
+            background-color: aqua;
+            animation-name: bgcolorchange;
+            animation-duration: 4s;
+        }
+        @keyframes bgcolorchange{
+            0%{
+                background-color: brown;
+            }
+            10%{
+                background-color: bisque;
+            }
+            20%{
+                background-color: black;
+            }
+            30%{
+                background-color: azure;
+            }
+            40%{
+                background-color: blueviolet;
+            }
+            50%{
+                background-color: aquamarine;
+            }
+            60%{
+                background-color: goldenrod;
+            }
+            70%{
+                background-color: darkgreen;
+            }
+            80%{
+                background-color: darkgray;
+            }
+            90%{
+                background-color: fuchsia;
+            }
+            100%{
+                background-color: lightpink;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ol>
+            <li>home</li>
+            <li>about</li>
+            <li>contact</li>
+            <li>help</li>
+            <li>login</li>
+        </ol>
+    </nav>
+    <main>
+        <section id="background video">
+            <video src="./RTEG2702.MP4" loop autoplay></video>
+        </section>
+        <section> <h1>WELCOME TO KM MART</h1></section>
+        <section><h2 id="ELECTRONIC-DEVICE-SECTION">ELECTRONIC-DEVICE-SECTION:</h2></section>
+    
+        <section id="electonic-devices">
+            <div id="product-card">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.jITaZ8CIiXaz1qtH8RnNAQHaEJ?pid=Api&h=220&P=0" alt="">
+                <div class="product-info">
+                    <h4>Name:Laptop</h4>
+                    <h4>Cost : $50000</h4>
+                    <h4>Rating: 4.5/5</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe voluptas odio natus tenetur quo
+                        eaque nobis reprehenderit. Sapiente fugiat dolor, corporis adipisci, volupt.</p>
+                </div>
+                 <div class="btn-container">
+                    <button>buy</button>
+                    <button>add card</button>
+                </div>
+            </div>
+         
+             <div id="product-card">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.jITaZ8CIiXaz1qtH8RnNAQHaEJ?pid=Api&h=220&P=0" alt="">
+                <div class="product-info">
+                    <h4>Name:Laptop</h4>
+                    <h4>Cost : $50000</h4>
+                    <h4>Rating: 4.5/5</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe voluptas odio natus tenetur quo
+                        eaque nobis reprehenderit. Sapiente fugiat dolor, corporis adipisci, volupt.</p>
+                </div>
+                 <div class="btn-container">
+                    <button>buy</button>
+                    <button>add card</button>
+                </div>
+            </div>
+          <div id="product-card">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.jITaZ8CIiXaz1qtH8RnNAQHaEJ?pid=Api&h=220&P=0" alt="">
+                <div class="product-info">
+                    <h4>Name:Laptop</h4>
+                    <h4>Cost : $50000</h4>
+                    <h4>Rating: 4.5/5</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe voluptas odio natus tenetur quo
+                        eaque nobis reprehenderit. Sapiente fugiat dolor, corporis adipisci, volupt.</p>
+                </div>
+                 <div class="btn-container">
+                    <button>buy</button>
+                    <button>add card</button>
+                </div>
+            </div>
+          <div id="product-card">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.jITaZ8CIiXaz1qtH8RnNAQHaEJ?pid=Api&h=220&P=0" alt="">
+                <div class="product-info">
+                    <h4>Name:Laptop</h4>
+                    <h4>Cost : $50000</h4>
+                    <h4>Rating: 4.5/5</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe voluptas odio natus tenetur quo
+                        eaque nobis reprehenderit. Sapiente fugiat dolor, corporis adipisci, volupt.</p>
+                </div>
+                 <div class="btn-container">
+                    <button>buy</button>
+                    <button>add card</button>
+                </div>
+            </div>
+          <div id="product-card">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.jITaZ8CIiXaz1qtH8RnNAQHaEJ?pid=Api&h=220&P=0" alt="">
+                <div class="product-info">
+                    <h4>Name:Laptop</h4>
+                    <h4>Cost : $50000</h4>
+                    <h4>Rating: 4.5/5</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe voluptas odio natus tenetur quo
+                        eaque nobis reprehenderit. Sapiente fugiat dolor, corporis adipisci, volupt.</p>
+                </div>
+                 <div class="btn-container">
+                    <button>buy</button>
+                    <button>add card</button>
+                </div>
+            </div>
+          <div id="product-card">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.jITaZ8CIiXaz1qtH8RnNAQHaEJ?pid=Api&h=220&P=0" alt="">
+                <div class="product-info">
+                    <h4>Name:Laptop</h4>
+                    <h4>Cost : $50000</h4>
+                    <h4>Rating: 4.5/5</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe voluptas odio natus tenetur quo
+                        eaque nobis reprehenderit. Sapiente fugiat dolor, corporis adipisci, volupt.</p>
+                </div>
+                 <div class="btn-container">
+                    <button>buy</button>
+                    <button>add card</button>
+                </div>
+            </div>
+        </section>
+        <section>
+            <aside>
+                <img src="https://up.yimg.com/ib/th/id/OIP.GOxWWwPy-60orP0PSlXLBQHaHa?pid=Api&rs=1&c=1&qlt=95&w=111&h=111" alt="">
+                <img src="https://s.yimg.com/fz/api/res/1.2/i7Rggu8MogUI5FifF4kOdA--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD00MTI7cHhvZmY9NTA7cHlvZmY9MTAwO3E9ODA7c3M9MTt3PTM4OA--/https://i.pinimg.com/736x/c8/d3/d4/c8d3d4d12a8ea35b58e35de9ec820a22.jpg" alt="">
+                <img src="https://s.yimg.com/fz/api/res/1.2/vN.I1f.tDAzG.dfbNvoypg--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD00MTI7cHhvZmY9NTA7cHlvZmY9MTAwO3E9ODA7c3M9MTt3PTM4OA--/https://i.pinimg.com/736x/f4/8c/86/f48c86223acf34d01e75b7f426862f61.jpg" alt="">
+                <img src="https://s.yimg.com/fz/api/res/1.2/EHToHFbuD8RGPK.UhCy98A--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD00MTI7cHhvZmY9NTA7cHlvZmY9MTAwO3E9ODA7c3M9MTt3PTM4OA--/https://i.pinimg.com/736x/27/f3/d3/27f3d3012e2979b2b5e9ade9b08c8b21.jpg" alt="">
+            </aside>
+        </section>
+    </main>
+</body>
+
+</html>

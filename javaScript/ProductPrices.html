@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let productPrice=[500,2000,3000,850,770,5550];
+        let mappedPrices= productPrice.map((price)=>{
+            //console.log(price);
+           // return price+200;
+           return price-price/10;
+
+            
+        });
+        console.log(mappedPrices);
+
+
+       filterProducts= mappedPrices.filter((price)=>{
+           return price>=1000&&price<=5000;
+        })
+
+        console.log(filterProducts);
+        
+        
+    </script>
+</body>
+</html>
